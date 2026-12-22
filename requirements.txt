@@ -1,0 +1,8 @@
+aiogram==3.13.1
+aiohttp==3.10.10
+telethon==1.36.0
+pypdf==5.1.0
+python-docx==1.1.2
+openpyxl==3.1.5
+reportlab==4.2.5
+redis==5.2.0
